@@ -1,0 +1,512 @@
+<!DOCTYPE html><html lang="en"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Miracle Store — Everyday Essentials. Elevated.</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config" data-stitch-original-src="ef31546d94e77c6b===../../tailwind.config.js">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'warm-ivory': '#F8F6F1',
+        'deep-charcoal': '#242424',
+        'muted-champagne': '#B79A75',
+        'soft-neutral-grey': '#EAE7E1',
+        'muted-grey': '#777777',
+        'primary': '#242424',
+        'on-primary': '#F8F6F1',
+        'secondary': '#B79A75',
+        'on-secondary': '#242424',
+        'accent': '#B79A75',
+        'on-accent': '#242424',
+        'surface': '#F8F6F1',
+        'on-surface': '#242424',
+        'on-surface-variant': '#5E5B55',
+        'surface-container-low': '#F3EFE8',
+        'surface-container': '#FFFFFF',
+        'surface-container-high': '#EFEAE1',
+        'outline': '#EAE7E1',
+        'outline-variant': '#D4CFC5',
+        'success': '#2D6A4F',
+        'on-success': '#FFFFFF',
+        'warning': '#9C6615',
+        'on-warning': '#FFFFFF',
+        'error': '#9B2C2C',
+        'on-error': '#FFFFFF',
+      },
+      borderRadius: {
+        'none': '0px',
+        'xs': '2px',
+        'sm': '4px',
+        'DEFAULT': '6px',
+        'md': '8px',
+        'lg': '12px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '16px',
+        'gutter-lg': '24px',
+        'gutter-xl': '32px',
+        'section-sm': '40px',
+        'section': '64px',
+        'page-margin': '24px',
+      },
+      fontFamily: {
+        'display': ['"Crimson Pro"', 'sans-serif'],
+        'headline': ['"Crimson Pro"', 'sans-serif'],
+        'title': ['"Commissioner"', 'sans-serif'],
+        'body': ['"Commissioner"', 'sans-serif'],
+        'label': ['"Commissioner"', 'sans-serif'],
+      },
+      fontSize: {
+        'display-lg': ['56px', { lineHeight: '62px', letterSpacing: '-0.5px', fontWeight: '500' }],
+        'display-lg-mobile': ['32px', { lineHeight: '38px', letterSpacing: '-0.25px', fontWeight: '500' }],
+        'display-md': ['44px', { lineHeight: '50px', letterSpacing: '-0.4px', fontWeight: '500' }],
+        'display-md-mobile': ['28px', { lineHeight: '34px', letterSpacing: '-0.2px', fontWeight: '500' }],
+        'headline-lg': ['36px', { lineHeight: '42px', letterSpacing: '-0.25px', fontWeight: '500' }],
+        'headline-lg-mobile': ['26px', { lineHeight: '32px', letterSpacing: '-0.15px', fontWeight: '500' }],
+        'headline-md': ['28px', { lineHeight: '34px', letterSpacing: '-0.1px', fontWeight: '500' }],
+        'headline-sm': ['22px', { lineHeight: '28px', letterSpacing: '0px', fontWeight: '500' }],
+        'title-lg': ['18px', { lineHeight: '26px', letterSpacing: '0px', fontWeight: '600' }],
+        'title-md': ['16px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '500' }],
+        'title-sm': ['14px', { lineHeight: '20px', letterSpacing: '0.1px', fontWeight: '500' }],
+        'body-lg': ['16px', { lineHeight: '26px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-md': ['14px', { lineHeight: '22px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-sm': ['13px', { lineHeight: '19px', letterSpacing: '0.1px', fontWeight: '400' }],
+        'label-lg': ['13px', { lineHeight: '18px', letterSpacing: '0.8px', fontWeight: '600' }],
+        'label-md': ['12px', { lineHeight: '16px', letterSpacing: '0.6px', fontWeight: '500' }],
+        'label-sm': ['11px', { lineHeight: '14px', letterSpacing: '0.5px', fontWeight: '500' }],
+      },
+      transitionDuration: {
+        'state-change': '150ms',
+        'surface-enter': '280ms',
+        'surface-exit': '180ms',
+        'image-hover': '450ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+        'surface-exit': '0ms',
+        'image-hover': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+        'surface-exit': 'cubic-bezier(0.3, 0, 1, 1)',
+        'image-hover': 'cubic-bezier(0.22, 1, 0.36, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Crimson+Pro:ital,wght@0,400;0,500;0,600;1,400&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Commissioner:wght@400;500;600&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>
+    .material-symbols-outlined { display: inline-block; width: 1em; height: 1em; line-height: 1 !important; box-sizing: content-box; overflow: hidden; white-space: nowrap; direction: ltr; vertical-align: middle; }
+    [hidden] { display: none !important; }
+  </style>
+</head>
+<body class="bg-surface text-on-surface font-body min-h-screen flex flex-col">
+
+  <!-- Shared Desktop Header -->
+  <header class="sticky top-0 z-30 bg-surface border-b border-outline">
+    <div class="max-w-[1320px] mx-auto px-page-margin h-20 flex items-center justify-between gap-gutter-lg">
+      <a href="../homepage/Homepage.html" class="flex items-center gap-gutter-sm">
+        <span class="font-headline text-headline-sm text-on-surface tracking-tight" data-design-text-token="headline-sm">MIRACLE STORE</span>
+      </a>
+
+      <nav aria-label="Primary navigation" class="hidden lg:flex items-center gap-gutter-xl">
+        <a href="../homepage/Homepage.html" class="font-label text-label-md uppercase text-on-surface border-b-2 border-accent pb-1" data-design-text-token="label-md">Home</a>
+        <a href="../shop-catalogue/ShopCatalogue.html" class="font-label text-label-md uppercase text-on-surface-variant hover:text-on-surface transition-colors duration-state-change pb-1" data-design-text-token="label-md">Shop</a>
+        <a href="../category-watches/CategoryWatches.html" class="font-label text-label-md uppercase text-on-surface-variant hover:text-on-surface transition-colors duration-state-change pb-1" data-design-text-token="label-md">Watches</a>
+        <a href="../shop-catalogue/ShopCatalogue.html?category=wallets" class="font-label text-label-md uppercase text-on-surface-variant hover:text-on-surface transition-colors duration-state-change pb-1" data-design-text-token="label-md">Wallets</a>
+        <a href="../shop-catalogue/ShopCatalogue.html?category=eyewear" class="font-label text-label-md uppercase text-on-surface-variant hover:text-on-surface transition-colors duration-state-change pb-1" data-design-text-token="label-md">Eyewear</a>
+        <a href="../shop-catalogue/ShopCatalogue.html?category=perfumes" class="font-label text-label-md uppercase text-on-surface-variant hover:text-on-surface transition-colors duration-state-change pb-1" data-design-text-token="label-md">Perfumes</a>
+        <a href="../contact-us/ContactUs.html" class="font-label text-label-md uppercase text-on-surface-variant hover:text-on-surface transition-colors duration-state-change pb-1" data-design-text-token="label-md">Contact</a>
+      </nav>
+
+      <div class="flex items-center gap-gutter-sm">
+        <button data-component-id="button-icon" data-component-type="button" data-component-variant="icon" type="button" aria-label="Search products" onclick="document.getElementById(&#39;search-drawer&#39;).toggleAttribute(&#39;hidden&#39;)" class="inline-flex items-center justify-center w-10 h-10 rounded-full text-on-surface hover:bg-surface-container-low transition-colors duration-state-change cursor-pointer">
+          <span class="material-symbols-outlined text-title-lg">search</span>
+        </button>
+        <a href="../contact-us/ContactUs.html" aria-label="WhatsApp and Contact" class="inline-flex items-center justify-center w-10 h-10 rounded-full text-on-surface hover:bg-surface-container-low transition-colors duration-state-change">
+          <span class="material-symbols-outlined text-title-lg">chat</span>
+        </a>
+      </div>
+    </div>
+
+    <!-- Expandable Search Bar -->
+    <div id="search-drawer" hidden class="border-t border-outline bg-surface-container py-gutter-md">
+      <div class="max-w-[1320px] mx-auto px-page-margin flex items-center gap-gutter-md">
+        <span class="material-symbols-outlined text-title-md text-on-surface-variant" aria-hidden="true">search</span>
+        <input type="search" placeholder="Search watches, wallets, eyewear, perfumes..." class="w-full bg-transparent border-0 font-body text-body-md text-on-surface placeholder:text-on-surface-variant focus:ring-0 focus:outline-none">
+        <button type="button" onclick="document.getElementById(&#39;search-drawer&#39;).setAttribute(&#39;hidden&#39;, &#39;&#39;)" aria-label="Close search" class="text-on-surface-variant hover:text-on-surface cursor-pointer">
+          <span class="material-symbols-outlined text-title-md">close</span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main class="flex-1">
+    <!-- Hero Section -->
+    <section class="border-b border-outline bg-surface-container-low">
+      <div class="max-w-[1320px] mx-auto px-page-margin py-section-sm lg:py-section grid grid-cols-1 lg:grid-cols-12 gap-gutter-xl items-center">
+        <div class="lg:col-span-5 flex flex-col gap-gutter-lg">
+          <span class="font-label text-label-md uppercase text-on-surface-variant" data-design-text-token="label-md">Curated Lifestyle &amp; Accessories</span>
+          <h1 data-component-id="typography-display" data-component-type="typography" data-component-variant="display" data-design-text-token="display-lg" class="font-headline text-display-lg text-on-surface text-balance">Everyday Essentials. Elevated.</h1>
+          <p class="font-body text-body-lg text-on-surface-variant text-pretty max-w-prose" data-design-text-token="body-lg">
+            Discover Miracle Store—a thoughtful edit of watches, leather wallets, eyewear, signature fragrances, and personal-care essentials designed to bring quiet confidence to your daily routine.
+          </p>
+          <div class="flex flex-wrap items-center gap-gutter-md pt-gutter-xs">
+            <a href="../shop-catalogue/ShopCatalogue.html" data-component-id="button-primary" data-component-type="button" data-component-variant="primary" class="inline-flex items-center justify-center gap-gutter-sm bg-primary text-on-primary px-gutter-lg py-gutter-md rounded-sm border border-primary hover:bg-on-surface-variant hover:border-on-surface-variant transition-colors duration-state-change">
+              <span class="font-label text-label-lg uppercase" data-design-text-token="label-lg">Explore Collection</span>
+            </a>
+            <a href="../about-us/AboutUs.html" data-component-id="button-secondary" data-component-type="button" data-component-variant="secondary" class="inline-flex items-center justify-center gap-gutter-sm bg-surface-container text-on-surface px-gutter-lg py-gutter-md rounded-sm border border-outline-variant hover:border-primary transition-colors duration-state-change">
+              <span class="font-label text-label-lg uppercase" data-design-text-token="label-lg">Discover Miracle</span>
+            </a>
+          </div>
+        </div>
+
+        <div class="lg:col-span-7">
+          <div class="aspect-[16/10] w-full overflow-hidden border border-outline bg-surface-container">
+            <img src="https://lh3.googleusercontent.com/aida/ALJJyrDqDph439Hh-VQY_LdivEVofEk3elXpDL2eSbItHwy_dgjZcVECXhOINMH5vGqgGGvt6o-WCz9mG8-Ch25WwOmwHWq0KjeWnszkn_W0LMUXgFsu-N5q0w2ZRinFpRHayralpLDTznDIykeDgBlYmi0REX1Ce56KvfUJX4MDC1QuxkHoSVpuvg-ftuqI2eGI5nGkSmTKcYxILfJxp6pFJqlxXZbwIjDIEC3bUmDyzFXTvQNYWEhL8w9uYg" alt="Curated flat-lay of Miracle Store watch, leather wallet, eyewear, and perfume on warm ivory stone" class="w-full h-full object-cover" data-stitch-original-src="311526f9c24b2d9c===../../images/hero_lifestyle.jpg">
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Shop by Category -->
+    <section class="py-section border-b border-outline">
+      <div class="max-w-[1320px] mx-auto px-page-margin flex flex-col gap-gutter-xl">
+        <div class="flex flex-col md:flex-row md:items-end justify-between gap-gutter-md">
+          <div class="flex flex-col gap-gutter-xs">
+            <span class="font-label text-label-md uppercase text-on-surface-variant" data-design-text-token="label-md">Departments</span>
+            <h2 class="font-headline text-headline-lg text-on-surface" data-design-text-token="headline-lg">Shop by Category</h2>
+          </div>
+          <a href="../shop-catalogue/ShopCatalogue.html" class="inline-flex items-center gap-gutter-xs font-label text-label-lg uppercase text-on-surface hover:text-accent transition-colors duration-state-change">
+            <span data-design-text-token="label-lg">View Full Catalogue</span>
+            <span class="material-symbols-outlined text-title-sm" aria-hidden="true">arrow_forward</span>
+          </a>
+        </div>
+
+        <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-5 gap-gutter-lg items-stretch">
+          <!-- Category 1: Watches -->
+          <a href="../category-watches/CategoryWatches.html" data-component-id="card-interactive" data-component-type="card" data-component-variant="interactive" class="group bg-surface-container border border-outline hover:border-accent transition-colors duration-state-change flex flex-col h-full">
+            <div class="aspect-[3/4] w-full overflow-hidden bg-surface-container-low">
+              <img src="https://lh3.googleusercontent.com/aida/ALJJyrBsQP_ENMdFL8IACaAAmo8R8n11ilaUecnj7O8jKnrsfLwIjfksE4tFP8bbDK3eFd9zKWma0b6MrVY4GHp40kQAA6NIk_Qb-np6dCri2miquc14xn3NAKRGrhru5CGTMzPqA5PXkh1WzUvq5sAUXTYIvms8WXrm87QhaT9cQYa-MnP6WzAjWSaC9y8tCCI-rgwOTkAiocUasY8uztBBqDeFhqW1vVZgFNf1aMJdMqUbo1Mp1YA" alt="Minimalist analog watch on warm ivory linen" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-image-hover ease-image-hover" data-stitch-original-src="a2dee02193c1a533===../../images/cat_watches.jpg">
+            </div>
+            <div class="p-gutter-md flex items-center justify-between gap-gutter-sm">
+              <h3 class="font-headline text-headline-sm text-on-surface" data-design-text-token="headline-sm">Watches</h3>
+              <span class="material-symbols-outlined text-title-md text-on-surface-variant group-hover:text-on-surface transition-colors duration-state-change" aria-hidden="true">arrow_outward</span>
+            </div>
+          </a>
+
+          <!-- Category 2: Wallets -->
+          <a href="../shop-catalogue/ShopCatalogue.html?category=wallets" data-component-id="card-interactive" data-component-type="card" data-component-variant="interactive" class="group bg-surface-container border border-outline hover:border-accent transition-colors duration-state-change flex flex-col h-full">
+            <div class="aspect-[3/4] w-full overflow-hidden bg-surface-container-low">
+              <img src="https://lh3.googleusercontent.com/aida/ALJJyrBolzaCQl91gDrz-ylnBo5Xi6BWjsu9bQCESSh36-9EeumiROObCvhtTF_zHsHrfjSCCryD_jyCzK62Vh9lUArJCCdVXEiJNMjzSbrDSwTeBbA6bIhowX56gPdubfmSq-8nggOJ16MpnoSFbomIab8CGOcBqkBf1Ah8FgT5ap5xei4EsNDOtu1naX9kQFIaPls2lxqIk7aBEDRhz1bE2K6fAFN-Ud5y94w307AfMc2o0vnHBsuj" alt="Slim leather bifold wallet on travertine stone" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-image-hover ease-image-hover" data-stitch-original-src="27dd9616b9a4577f===../../images/cat_wallets.jpg">
+            </div>
+            <div class="p-gutter-md flex items-center justify-between gap-gutter-sm">
+              <h3 class="font-headline text-headline-sm text-on-surface" data-design-text-token="headline-sm">Wallets</h3>
+              <span class="material-symbols-outlined text-title-md text-on-surface-variant group-hover:text-on-surface transition-colors duration-state-change" aria-hidden="true">arrow_outward</span>
+            </div>
+          </a>
+
+          <!-- Category 3: Eyewear -->
+          <a href="../shop-catalogue/ShopCatalogue.html?category=eyewear" data-component-id="card-interactive" data-component-type="card" data-component-variant="interactive" class="group bg-surface-container border border-outline hover:border-accent transition-colors duration-state-change flex flex-col h-full">
+            <div class="aspect-[3/4] w-full overflow-hidden bg-surface-container-low">
+              <img src="https://lh3.googleusercontent.com/aida/ALJJyrADaZYVrW2URgfBeKiClWcaDuzTS2lSw56jFNabY7abBSYVKCLWJ6K4jQUk1TcaWE0P3_4yFWnCF1_ujIqt5KlZpvHyqglRLe0TOTts2sfY0N7Vv3PZEGIfrn5d4OHK_ByBY8c7jc3ASAB-p6oNhvSpk6DZ-6DqFqa45loctknxvTRRWOb9BtGiiWBzT17514HshDU29lNamOkRBq242skjFmOykQswM2vwFEwXV5NC3KJWVWGQ" alt="Tortoiseshell sunglasses on ivory pedestal" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-image-hover ease-image-hover" data-stitch-original-src="172cb7b3f7ed5161===../../images/cat_eyewear.jpg">
+            </div>
+            <div class="p-gutter-md flex items-center justify-between gap-gutter-sm">
+              <h3 class="font-headline text-headline-sm text-on-surface" data-design-text-token="headline-sm">Eyewear</h3>
+              <span class="material-symbols-outlined text-title-md text-on-surface-variant group-hover:text-on-surface transition-colors duration-state-change" aria-hidden="true">arrow_outward</span>
+            </div>
+          </a>
+
+          <!-- Category 4: Perfumes -->
+          <a href="../shop-catalogue/ShopCatalogue.html?category=perfumes" data-component-id="card-interactive" data-component-type="card" data-component-variant="interactive" class="group bg-surface-container border border-outline hover:border-accent transition-colors duration-state-change flex flex-col h-full">
+            <div class="aspect-[3/4] w-full overflow-hidden bg-surface-container-low">
+              <img src="https://lh3.googleusercontent.com/aida/ALJJyrDPDt8WvlJXbvL2mXIu_XkC4eTFpsNVVvM9VC3yoVbk8FWymX9u4alA1GDVrq9ODpr8kjNCsLsKX_N10B5Vu5Fnx5He5yuXSUiAVERLYS9j3V7VivJZijTc7QTqYump4KA7jaDDXSd4DI1lJNO5FLy2z3g9FU6aXBhJcsQlukdQDViK47CixDm-foIDXprwbXfHV2v3U3q-YT91EGqav6ELZD_3rJDpbCMH5UfXPgea1tKzMM68PQ" alt="Amber glass eau de parfum bottle on ivory stone" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-image-hover ease-image-hover" data-stitch-original-src="3260d7438a4ce59a===../../images/cat_perfumes.jpg">
+            </div>
+            <div class="p-gutter-md flex items-center justify-between gap-gutter-sm">
+              <h3 class="font-headline text-headline-sm text-on-surface" data-design-text-token="headline-sm">Perfumes</h3>
+              <span class="material-symbols-outlined text-title-md text-on-surface-variant group-hover:text-on-surface transition-colors duration-state-change" aria-hidden="true">arrow_outward</span>
+            </div>
+          </a>
+
+          <!-- Category 5: Beauty & Personal Care -->
+          <a href="../shop-catalogue/ShopCatalogue.html?category=beauty" data-component-id="card-interactive" data-component-type="card" data-component-variant="interactive" class="group bg-surface-container border border-outline hover:border-accent transition-colors duration-state-change flex flex-col h-full">
+            <div class="aspect-[3/4] w-full overflow-hidden bg-surface-container-low">
+              <img src="https://lh3.googleusercontent.com/aida/ALJJyrCpNy1ILjVHGSoClAO2ZfRWRMA_BDIlTJX2hy97_HfhRkqhLpbt5-ToMQ092p7_rCih-eAmwnBM1iLtNHGfUwnGNrk9QYYm7V0IngXn_L1HbfGbqfhkODEA3XAP3PkXwpzvuc6jdj6C8aCmBMNonV7kBQrhygB2lHZ0S6KSC-5kUdqerC37Faop3ZL6B5RzglXi9GzYG3KubHYCyBVBBuC8hF6NozR6SVe4-ruhm4-rSC5jDA8" alt="Minimalist glass serum bottle and cream jar on travertine tray" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-image-hover ease-image-hover" data-stitch-original-src="92c5f3412939e4fb===../../images/cat_beauty.jpg">
+            </div>
+            <div class="p-gutter-md flex items-center justify-between gap-gutter-sm">
+              <h3 class="font-headline text-headline-sm text-on-surface" data-design-text-token="headline-sm">Beauty &amp; Care</h3>
+              <span class="material-symbols-outlined text-title-md text-on-surface-variant group-hover:text-on-surface transition-colors duration-state-change" aria-hidden="true">arrow_outward</span>
+            </div>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- Featured Collection & Demo New Arrivals -->
+    <section class="py-section border-b border-outline bg-surface-container-low">
+      <div class="max-w-[1320px] mx-auto px-page-margin flex flex-col gap-gutter-xl">
+        <div class="flex flex-col md:flex-row md:items-end justify-between gap-gutter-md">
+          <div class="flex flex-col gap-gutter-xs">
+            <div class="flex items-center gap-gutter-sm">
+              <span class="font-label text-label-md uppercase text-on-surface-variant" data-design-text-token="label-md">Featured Collection</span>
+              <span data-component-id="badge-status" data-component-type="badge" data-component-variant="status" role="status" class="inline-flex items-center px-gutter-sm py-gutter-xs rounded-xs bg-surface-container-low border border-outline text-on-surface-variant">
+                <span class="font-label text-label-md uppercase" data-design-text-token="label-md">Sample Preview</span>
+              </span>
+            </div>
+            <h2 class="font-headline text-headline-lg text-on-surface" data-design-text-token="headline-lg">New Arrivals (Demo Selection)</h2>
+          </div>
+          <p class="font-body text-body-sm text-on-surface-variant max-w-md" data-design-text-token="body-sm">
+            Representative sample pieces showing how Miracle Store inventory will appear once live pricing and stock are added.
+          </p>
+        </div>
+
+        <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-gutter-lg items-stretch">
+          <!-- Demo Product 1 -->
+          <article data-component-id="card-elevated" data-component-type="card" data-component-variant="elevated" class="bg-surface-container border border-outline flex flex-col h-full">
+            <a href="../product-detail/ProductDetail.html" class="aspect-[4/5] w-full overflow-hidden bg-surface-container-low block">
+              <img src="https://lh3.googleusercontent.com/aida/ALJJyrBsQP_ENMdFL8IACaAAmo8R8n11ilaUecnj7O8jKnrsfLwIjfksE4tFP8bbDK3eFd9zKWma0b6MrVY4GHp40kQAA6NIk_Qb-np6dCri2miquc14xn3NAKRGrhru5CGTMzPqA5PXkh1WzUvq5sAUXTYIvms8WXrm87QhaT9cQYa-MnP6WzAjWSaC9y8tCCI-rgwOTkAiocUasY8uztBBqDeFhqW1vVZgFNf1aMJdMqUbo1Mp1YA" alt="Classic Ivory Dial Watch" class="w-full h-full object-cover hover:scale-105 transition-transform duration-image-hover ease-image-hover" data-stitch-original-src="a2dee02193c1a533===../../images/cat_watches.jpg">
+            </a>
+            <div class="p-gutter-md flex flex-col flex-1 justify-between gap-gutter-md">
+              <div class="flex flex-col gap-gutter-xs">
+                <span class="font-label text-label-sm text-on-surface-variant uppercase" data-design-text-token="label-sm">Watches • Demo Item</span>
+                <h3 class="font-headline text-headline-sm text-on-surface" data-design-text-token="headline-sm">Classic Ivory Dial Watch</h3>
+                <p class="font-body text-body-sm text-on-surface-variant" data-design-text-token="body-sm">Price available on enquiry</p>
+              </div>
+              <a href="../product-detail/ProductDetail.html" class="inline-flex items-center justify-between pt-gutter-sm border-t border-outline font-label text-label-md uppercase text-on-surface hover:text-accent transition-colors duration-state-change">
+                <span data-design-text-token="label-md">View Product</span>
+                <span class="material-symbols-outlined text-title-sm" aria-hidden="true">arrow_forward</span>
+              </a>
+            </div>
+          </article>
+
+          <!-- Demo Product 2 -->
+          <article data-component-id="card-elevated" data-component-type="card" data-component-variant="elevated" class="bg-surface-container border border-outline flex flex-col h-full">
+            <a href="../product-detail/ProductDetail.html" class="aspect-[4/5] w-full overflow-hidden bg-surface-container-low block">
+              <img src="https://lh3.googleusercontent.com/aida/ALJJyrBolzaCQl91gDrz-ylnBo5Xi6BWjsu9bQCESSh36-9EeumiROObCvhtTF_zHsHrfjSCCryD_jyCzK62Vh9lUArJCCdVXEiJNMjzSbrDSwTeBbA6bIhowX56gPdubfmSq-8nggOJ16MpnoSFbomIab8CGOcBqkBf1Ah8FgT5ap5xei4EsNDOtu1naX9kQFIaPls2lxqIk7aBEDRhz1bE2K6fAFN-Ud5y94w307AfMc2o0vnHBsuj" alt="Espresso Slim Leather Bifold" class="w-full h-full object-cover hover:scale-105 transition-transform duration-image-hover ease-image-hover" data-stitch-original-src="27dd9616b9a4577f===../../images/cat_wallets.jpg">
+            </a>
+            <div class="p-gutter-md flex flex-col flex-1 justify-between gap-gutter-md">
+              <div class="flex flex-col gap-gutter-xs">
+                <span class="font-label text-label-sm text-on-surface-variant uppercase" data-design-text-token="label-sm">Wallets • Demo Item</span>
+                <h3 class="font-headline text-headline-sm text-on-surface" data-design-text-token="headline-sm">Espresso Slim Leather Bifold</h3>
+                <p class="font-body text-body-sm text-on-surface-variant" data-design-text-token="body-sm">Price available on enquiry</p>
+              </div>
+              <a href="../product-detail/ProductDetail.html" class="inline-flex items-center justify-between pt-gutter-sm border-t border-outline font-label text-label-md uppercase text-on-surface hover:text-accent transition-colors duration-state-change">
+                <span data-design-text-token="label-md">View Product</span>
+                <span class="material-symbols-outlined text-title-sm" aria-hidden="true">arrow_forward</span>
+              </a>
+            </div>
+          </article>
+
+          <!-- Demo Product 3 -->
+          <article data-component-id="card-elevated" data-component-type="card" data-component-variant="elevated" class="bg-surface-container border border-outline flex flex-col h-full">
+            <a href="../product-detail/ProductDetail.html" class="aspect-[4/5] w-full overflow-hidden bg-surface-container-low block">
+              <img src="https://lh3.googleusercontent.com/aida/ALJJyrADaZYVrW2URgfBeKiClWcaDuzTS2lSw56jFNabY7abBSYVKCLWJ6K4jQUk1TcaWE0P3_4yFWnCF1_ujIqt5KlZpvHyqglRLe0TOTts2sfY0N7Vv3PZEGIfrn5d4OHK_ByBY8c7jc3ASAB-p6oNhvSpk6DZ-6DqFqa45loctknxvTRRWOb9BtGiiWBzT17514HshDU29lNamOkRBq242skjFmOykQswM2vwFEwXV5NC3KJWVWGQ" alt="Tortoiseshell Sun Frame" class="w-full h-full object-cover hover:scale-105 transition-transform duration-image-hover ease-image-hover" data-stitch-original-src="172cb7b3f7ed5161===../../images/cat_eyewear.jpg">
+            </a>
+            <div class="p-gutter-md flex flex-col flex-1 justify-between gap-gutter-md">
+              <div class="flex flex-col gap-gutter-xs">
+                <span class="font-label text-label-sm text-on-surface-variant uppercase" data-design-text-token="label-sm">Eyewear • Demo Item</span>
+                <h3 class="font-headline text-headline-sm text-on-surface" data-design-text-token="headline-sm">Tortoiseshell Sun Frame</h3>
+                <p class="font-body text-body-sm text-on-surface-variant" data-design-text-token="body-sm">Price available on enquiry</p>
+              </div>
+              <a href="../product-detail/ProductDetail.html" class="inline-flex items-center justify-between pt-gutter-sm border-t border-outline font-label text-label-md uppercase text-on-surface hover:text-accent transition-colors duration-state-change">
+                <span data-design-text-token="label-md">View Product</span>
+                <span class="material-symbols-outlined text-title-sm" aria-hidden="true">arrow_forward</span>
+              </a>
+            </div>
+          </article>
+
+          <!-- Demo Product 4 -->
+          <article data-component-id="card-elevated" data-component-type="card" data-component-variant="elevated" class="bg-surface-container border border-outline flex flex-col h-full">
+            <a href="../product-detail/ProductDetail.html" class="aspect-[4/5] w-full overflow-hidden bg-surface-container-low block">
+              <img src="https://lh3.googleusercontent.com/aida/ALJJyrDPDt8WvlJXbvL2mXIu_XkC4eTFpsNVVvM9VC3yoVbk8FWymX9u4alA1GDVrq9ODpr8kjNCsLsKX_N10B5Vu5Fnx5He5yuXSUiAVERLYS9j3V7VivJZijTc7QTqYump4KA7jaDDXSd4DI1lJNO5FLy2z3g9FU6aXBhJcsQlukdQDViK47CixDm-foIDXprwbXfHV2v3U3q-YT91EGqav6ELZD_3rJDpbCMH5UfXPgea1tKzMM68PQ" alt="Amber Botanical Eau de Parfum" class="w-full h-full object-cover hover:scale-105 transition-transform duration-image-hover ease-image-hover" data-stitch-original-src="3260d7438a4ce59a===../../images/cat_perfumes.jpg">
+            </a>
+            <div class="p-gutter-md flex flex-col flex-1 justify-between gap-gutter-md">
+              <div class="flex flex-col gap-gutter-xs">
+                <span class="font-label text-label-sm text-on-surface-variant uppercase" data-design-text-token="label-sm">Perfumes • Demo Item</span>
+                <h3 class="font-headline text-headline-sm text-on-surface" data-design-text-token="headline-sm">Amber Botanical Eau de Parfum</h3>
+                <p class="font-body text-body-sm text-on-surface-variant" data-design-text-token="body-sm">Price available on enquiry</p>
+              </div>
+              <a href="../product-detail/ProductDetail.html" class="inline-flex items-center justify-between pt-gutter-sm border-t border-outline font-label text-label-md uppercase text-on-surface hover:text-accent transition-colors duration-state-change">
+                <span data-design-text-token="label-md">View Product</span>
+                <span class="material-symbols-outlined text-title-sm" aria-hidden="true">arrow_forward</span>
+              </a>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Why Shop With Miracle -->
+    <section class="py-section border-b border-outline">
+      <div class="max-w-[1320px] mx-auto px-page-margin flex flex-col gap-gutter-xl">
+        <div class="max-w-xl flex flex-col gap-gutter-xs">
+          <span class="font-label text-label-md uppercase text-on-surface-variant" data-design-text-token="label-md">Our Approach</span>
+          <h2 class="font-headline text-headline-lg text-on-surface" data-design-text-token="headline-lg">Why Shop With Miracle</h2>
+        </div>
+
+        <div class="grid grid-cols-1 md:grid-cols-3 gap-gutter-lg">
+          <div class="bg-surface-container border border-outline p-gutter-lg flex flex-col gap-gutter-sm">
+            <span class="material-symbols-outlined text-headline-md text-accent" aria-hidden="true">verified</span>
+            <h3 class="font-headline text-headline-sm text-on-surface" data-design-text-token="headline-sm">Thoughtful Curation</h3>
+            <p class="font-body text-body-md text-on-surface-variant text-pretty" data-design-text-token="body-md">
+              Every piece across watches, wallets, eyewear, fragrances, and personal care is selected for everyday wearability and understated craft.
+            </p>
+          </div>
+
+          <div class="bg-surface-container border border-outline p-gutter-lg flex flex-col gap-gutter-sm">
+            <span class="material-symbols-outlined text-headline-md text-accent" aria-hidden="true">chat</span>
+            <h3 class="font-headline text-headline-sm text-on-surface" data-design-text-token="headline-sm">Personal WhatsApp Guidance</h3>
+            <p class="font-body text-body-md text-on-surface-variant text-pretty" data-design-text-token="body-md">
+              Ask questions, request additional product photos, or confirm current availability directly with our team before placing an order.
+            </p>
+          </div>
+
+          <div class="bg-surface-container border border-outline p-gutter-lg flex flex-col gap-gutter-sm">
+            <span class="material-symbols-outlined text-headline-md text-accent" aria-hidden="true">inventory_2</span>
+            <h3 class="font-headline text-headline-sm text-on-surface" data-design-text-token="headline-sm">Transparent Ordering</h3>
+            <p class="font-body text-body-md text-on-surface-variant text-pretty" data-design-text-token="body-md">
+              Clear product presentation without marketplace clutter, making it simple to discover items and enquire at your own pace.
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- About Miracle Store Split -->
+    <section class="py-section border-b border-outline bg-surface-container-low">
+      <div class="max-w-[1320px] mx-auto px-page-margin grid grid-cols-1 lg:grid-cols-12 gap-gutter-xl items-center">
+        <div class="lg:col-span-6">
+          <div class="aspect-[4/3] w-full overflow-hidden border border-outline bg-surface-container">
+            <img src="https://lh3.googleusercontent.com/aida/ALJJyrCfIneuBevbtMR0A2hF1yoODcG77d2xIo0AV2bhg3z9kF6T8-C2Az-VHrLgKHnSNbJfVNP3L5roXquinKdzSYgK0kf_vf8Dh9YmNnVfRg92A1_Zz4lLm-eU1x0bD9sdCVl_phUjoEMxlKAuvRne2f4N9b6OKm3U_qwSZn9o6Wgth2LDyaEU2KP7gWJqzB2IG8TdZrIAsmw6QuLARhoUgdy502tGP3OQ73sM33L9KTqnEA9knc029JJ-" alt="Curated Miracle Store accessories arranged on a wooden and linen table" class="w-full h-full object-cover" data-stitch-original-src="c75f8c39b11268b0===../../images/about_atelier.jpg">
+          </div>
+        </div>
+        <div class="lg:col-span-6 flex flex-col gap-gutter-md lg:pl-gutter-xl">
+          <span class="font-label text-label-md uppercase text-on-surface-variant" data-design-text-token="label-md">About Miracle Store</span>
+          <h2 class="font-headline text-headline-lg text-on-surface text-balance" data-design-text-token="headline-lg">From Instagram Community to Digital Flagship</h2>
+          <p class="font-body text-body-lg text-on-surface-variant text-pretty" data-design-text-token="body-lg">
+            Built around our growing community at @miracle.com.pk, Miracle Store brings together timeless accessories and personal-care staples in a calm, easy-to-browse catalogue.
+          </p>
+          <div class="pt-gutter-sm">
+            <a href="../about-us/AboutUs.html" class="inline-flex items-center gap-gutter-xs font-label text-label-lg uppercase text-on-surface border-b border-primary pb-1 hover:text-accent hover:border-accent transition-colors duration-state-change">
+              <span data-design-text-token="label-lg">Read Our Story</span>
+              <span class="material-symbols-outlined text-title-sm" aria-hidden="true">arrow_forward</span>
+            </a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Instagram-Inspired Visual Gallery -->
+    <section class="py-section border-b border-outline">
+      <div class="max-w-[1320px] mx-auto px-page-margin flex flex-col gap-gutter-xl">
+        <div class="flex flex-col md:flex-row md:items-end justify-between gap-gutter-md">
+          <div class="flex flex-col gap-gutter-xs">
+            <span class="font-label text-label-md uppercase text-on-surface-variant" data-design-text-token="label-md">@miracle.com.pk</span>
+            <h2 class="font-headline text-headline-lg text-on-surface" data-design-text-token="headline-lg">In the Frame</h2>
+          </div>
+          <a href="https://www.instagram.com/miracle.com.pk/" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-gutter-xs font-label text-label-lg uppercase text-on-surface hover:text-accent transition-colors duration-state-change">
+            <span data-design-text-token="label-lg">Follow on Instagram</span>
+            <span class="material-symbols-outlined text-title-sm" aria-hidden="true">open_in_new</span>
+          </a>
+        </div>
+
+        <div class="grid grid-cols-2 lg:grid-cols-4 gap-gutter-md">
+          <a href="https://www.instagram.com/miracle.com.pk/" target="_blank" rel="noopener noreferrer" class="aspect-square overflow-hidden border border-outline bg-surface-container block">
+            <img src="https://lh3.googleusercontent.com/aida/ALJJyrB-cg3Ijul213ewbYPMaP-HTTaRso5sOxolQZTylNafbN1A0HOoK_zmd_VX9Rz59cCilLzGrNBN664teYRsz5MRVwiDeO9-oFsq_A9-1aYUdAAWgvQZbiqjCnwBHQBsg-yRsNW087278zsznCucNWUNPHFjb7CLpH3ZwV7O_zNzMIV5ETtU60Exd4brxSMKQYbzGODQqZa3z9ZLUO48b1xA9yE_e2KnhcIhXqHhsrJxqOhlGn6RVxsIr23j" alt="Close-up of minimalist watch dial" class="w-full h-full object-cover hover:scale-105 transition-transform duration-image-hover ease-image-hover" data-stitch-original-src="2990ac326bbc01f5===../../images/watch_detail_alt.jpg">
+          </a>
+          <a href="https://www.instagram.com/miracle.com.pk/" target="_blank" rel="noopener noreferrer" class="aspect-square overflow-hidden border border-outline bg-surface-container block">
+            <img src="https://lh3.googleusercontent.com/aida/ALJJyrDPDt8WvlJXbvL2mXIu_XkC4eTFpsNVVvM9VC3yoVbk8FWymX9u4alA1GDVrq9ODpr8kjNCsLsKX_N10B5Vu5Fnx5He5yuXSUiAVERLYS9j3V7VivJZijTc7QTqYump4KA7jaDDXSd4DI1lJNO5FLy2z3g9FU6aXBhJcsQlukdQDViK47CixDm-foIDXprwbXfHV2v3U3q-YT91EGqav6ELZD_3rJDpbCMH5UfXPgea1tKzMM68PQ" alt="Signature amber fragrance bottle" class="w-full h-full object-cover hover:scale-105 transition-transform duration-image-hover ease-image-hover" data-stitch-original-src="3260d7438a4ce59a===../../images/cat_perfumes.jpg">
+          </a>
+          <a href="https://www.instagram.com/miracle.com.pk/" target="_blank" rel="noopener noreferrer" class="aspect-square overflow-hidden border border-outline bg-surface-container block">
+            <img src="https://lh3.googleusercontent.com/aida/ALJJyrADaZYVrW2URgfBeKiClWcaDuzTS2lSw56jFNabY7abBSYVKCLWJ6K4jQUk1TcaWE0P3_4yFWnCF1_ujIqt5KlZpvHyqglRLe0TOTts2sfY0N7Vv3PZEGIfrn5d4OHK_ByBY8c7jc3ASAB-p6oNhvSpk6DZ-6DqFqa45loctknxvTRRWOb9BtGiiWBzT17514HshDU29lNamOkRBq242skjFmOykQswM2vwFEwXV5NC3KJWVWGQ" alt="Classic tortoiseshell eyewear" class="w-full h-full object-cover hover:scale-105 transition-transform duration-image-hover ease-image-hover" data-stitch-original-src="172cb7b3f7ed5161===../../images/cat_eyewear.jpg">
+          </a>
+          <a href="https://www.instagram.com/miracle.com.pk/" target="_blank" rel="noopener noreferrer" class="aspect-square overflow-hidden border border-outline bg-surface-container block">
+            <img src="https://lh3.googleusercontent.com/aida/ALJJyrCpNy1ILjVHGSoClAO2ZfRWRMA_BDIlTJX2hy97_HfhRkqhLpbt5-ToMQ092p7_rCih-eAmwnBM1iLtNHGfUwnGNrk9QYYm7V0IngXn_L1HbfGbqfhkODEA3XAP3PkXwpzvuc6jdj6C8aCmBMNonV7kBQrhygB2lHZ0S6KSC-5kUdqerC37Faop3ZL6B5RzglXi9GzYG3KubHYCyBVBBuC8hF6NozR6SVe4-ruhm4-rSC5jDA8" alt="Personal care serum and cream" class="w-full h-full object-cover hover:scale-105 transition-transform duration-image-hover ease-image-hover" data-stitch-original-src="92c5f3412939e4fb===../../images/cat_beauty.jpg">
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- Contact / WhatsApp CTA Band -->
+    <section class="py-section bg-surface-container">
+      <div class="max-w-[1320px] mx-auto px-page-margin flex flex-col items-center text-center gap-gutter-md">
+        <span class="font-label text-label-md uppercase text-on-surface-variant" data-design-text-token="label-md">Direct Assistance</span>
+        <h2 class="font-headline text-display-md text-on-surface text-balance max-w-2xl" data-design-text-token="display-md">Have a question about an item?</h2>
+        <p class="font-body text-body-lg text-on-surface-variant max-w-xl text-pretty" data-design-text-token="body-lg">
+          Reach out directly on WhatsApp for pricing, availability, and personalised recommendations.
+        </p>
+        <div class="pt-gutter-sm">
+          <a href="../contact-us/ContactUs.html" data-component-id="button-with-icon" data-component-type="button" data-component-variant="with-icon" class="inline-flex items-center justify-center gap-gutter-sm bg-primary text-on-primary px-gutter-xl py-gutter-md rounded-sm border border-primary hover:bg-on-surface-variant hover:border-on-surface-variant transition-colors duration-state-change">
+            <span class="material-symbols-outlined text-title-md" aria-hidden="true">chat</span>
+            <span class="font-label text-label-lg uppercase" data-design-text-token="label-lg">Enquire on WhatsApp</span>
+          </a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Shared Desktop Footer -->
+  <footer class="bg-surface-container-low border-t border-outline">
+    <div class="max-w-[1320px] mx-auto px-page-margin py-section-sm grid grid-cols-1 md:grid-cols-4 gap-gutter-xl">
+      <div class="flex flex-col gap-gutter-sm">
+        <span class="font-headline text-headline-sm text-on-surface" data-design-text-token="headline-sm">MIRACLE STORE</span>
+        <p class="font-body text-body-sm text-on-surface-variant text-pretty" data-design-text-token="body-sm">
+          Modern lifestyle essentials and accessories curated with quiet restraint.
+        </p>
+      </div>
+
+      <div class="flex flex-col gap-gutter-sm">
+        <span class="font-label text-label-md uppercase text-on-surface" data-design-text-token="label-md">Categories</span>
+        <ul class="flex flex-col gap-gutter-xs">
+          <li><a href="../category-watches/CategoryWatches.html" class="font-body text-body-sm text-on-surface-variant hover:text-on-surface">Watches</a></li>
+          <li><a href="../shop-catalogue/ShopCatalogue.html?category=wallets" class="font-body text-body-sm text-on-surface-variant hover:text-on-surface">Wallets</a></li>
+          <li><a href="../shop-catalogue/ShopCatalogue.html?category=eyewear" class="font-body text-body-sm text-on-surface-variant hover:text-on-surface">Eyewear</a></li>
+          <li><a href="../shop-catalogue/ShopCatalogue.html?category=perfumes" class="font-body text-body-sm text-on-surface-variant hover:text-on-surface">Perfumes</a></li>
+          <li><a href="../shop-catalogue/ShopCatalogue.html?category=beauty" class="font-body text-body-sm text-on-surface-variant hover:text-on-surface">Beauty &amp; Personal Care</a></li>
+        </ul>
+      </div>
+
+      <div class="flex flex-col gap-gutter-sm">
+        <span class="font-label text-label-md uppercase text-on-surface" data-design-text-token="label-md">Information</span>
+        <ul class="flex flex-col gap-gutter-xs">
+          <li><a href="../shop-catalogue/ShopCatalogue.html" class="font-body text-body-sm text-on-surface-variant hover:text-on-surface">Shop All</a></li>
+          <li><a href="../about-us/AboutUs.html" class="font-body text-body-sm text-on-surface-variant hover:text-on-surface">About Miracle Store</a></li>
+          <li><a href="../contact-us/ContactUs.html" class="font-body text-body-sm text-on-surface-variant hover:text-on-surface">Contact &amp; FAQ</a></li>
+          <li><a href="https://www.instagram.com/miracle.com.pk/" target="_blank" rel="noopener noreferrer" class="font-body text-body-sm text-on-surface-variant hover:text-on-surface">Instagram (@miracle.com.pk)</a></li>
+        </ul>
+      </div>
+
+      <div class="flex flex-col gap-gutter-sm">
+        <span class="font-label text-label-md uppercase text-on-surface" data-design-text-token="label-md">Enquiries</span>
+        <p class="font-body text-body-sm text-on-surface-variant" data-design-text-token="body-sm">
+          WhatsApp &amp; direct contact details will be linked here.
+        </p>
+        <a href="../contact-us/ContactUs.html" class="inline-flex items-center gap-gutter-xs font-label text-label-md uppercase text-on-surface border-b border-primary self-start pb-1 hover:text-accent hover:border-accent">
+          <span data-design-text-token="label-md">Message Us</span>
+          <span class="material-symbols-outlined text-title-sm" aria-hidden="true">arrow_forward</span>
+        </a>
+      </div>
+    </div>
+    <div class="border-t border-outline py-gutter-md">
+      <div class="max-w-[1320px] mx-auto px-page-margin flex flex-col sm:flex-row items-center justify-between gap-gutter-sm">
+        <span class="font-body text-body-sm text-on-surface-variant" data-design-text-token="body-sm">Miracle Store — Proposed Digital Storefront</span>
+        <span class="font-body text-body-sm text-on-surface-variant" data-design-text-token="body-sm">Sample catalogue content shown for preview</span>
+      </div>
+    </div>
+  </footer>
+
+
+
+</body></html>

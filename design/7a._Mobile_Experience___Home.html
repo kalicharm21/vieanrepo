@@ -1,0 +1,271 @@
+<!DOCTYPE html><html lang="en"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Miracle Store — Mobile Home</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config" data-stitch-original-src="ef31546d94e77c6b===../../tailwind.config.js">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'warm-ivory': '#F8F6F1',
+        'deep-charcoal': '#242424',
+        'muted-champagne': '#B79A75',
+        'soft-neutral-grey': '#EAE7E1',
+        'muted-grey': '#777777',
+        'primary': '#242424',
+        'on-primary': '#F8F6F1',
+        'secondary': '#B79A75',
+        'on-secondary': '#242424',
+        'accent': '#B79A75',
+        'on-accent': '#242424',
+        'surface': '#F8F6F1',
+        'on-surface': '#242424',
+        'on-surface-variant': '#5E5B55',
+        'surface-container-low': '#F3EFE8',
+        'surface-container': '#FFFFFF',
+        'surface-container-high': '#EFEAE1',
+        'outline': '#EAE7E1',
+        'outline-variant': '#D4CFC5',
+        'success': '#2D6A4F',
+        'on-success': '#FFFFFF',
+        'warning': '#9C6615',
+        'on-warning': '#FFFFFF',
+        'error': '#9B2C2C',
+        'on-error': '#FFFFFF',
+      },
+      borderRadius: {
+        'none': '0px',
+        'xs': '2px',
+        'sm': '4px',
+        'DEFAULT': '6px',
+        'md': '8px',
+        'lg': '12px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '16px',
+        'gutter-lg': '24px',
+        'gutter-xl': '32px',
+        'section-sm': '40px',
+        'section': '64px',
+        'page-margin': '24px',
+      },
+      fontFamily: {
+        'display': ['"Crimson Pro"', 'sans-serif'],
+        'headline': ['"Crimson Pro"', 'sans-serif'],
+        'title': ['"Commissioner"', 'sans-serif'],
+        'body': ['"Commissioner"', 'sans-serif'],
+        'label': ['"Commissioner"', 'sans-serif'],
+      },
+      fontSize: {
+        'display-lg': ['56px', { lineHeight: '62px', letterSpacing: '-0.5px', fontWeight: '500' }],
+        'display-lg-mobile': ['32px', { lineHeight: '38px', letterSpacing: '-0.25px', fontWeight: '500' }],
+        'display-md': ['44px', { lineHeight: '50px', letterSpacing: '-0.4px', fontWeight: '500' }],
+        'display-md-mobile': ['28px', { lineHeight: '34px', letterSpacing: '-0.2px', fontWeight: '500' }],
+        'headline-lg': ['36px', { lineHeight: '42px', letterSpacing: '-0.25px', fontWeight: '500' }],
+        'headline-lg-mobile': ['26px', { lineHeight: '32px', letterSpacing: '-0.15px', fontWeight: '500' }],
+        'headline-md': ['28px', { lineHeight: '34px', letterSpacing: '-0.1px', fontWeight: '500' }],
+        'headline-sm': ['22px', { lineHeight: '28px', letterSpacing: '0px', fontWeight: '500' }],
+        'title-lg': ['18px', { lineHeight: '26px', letterSpacing: '0px', fontWeight: '600' }],
+        'title-md': ['16px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '500' }],
+        'title-sm': ['14px', { lineHeight: '20px', letterSpacing: '0.1px', fontWeight: '500' }],
+        'body-lg': ['16px', { lineHeight: '26px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-md': ['14px', { lineHeight: '22px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-sm': ['13px', { lineHeight: '19px', letterSpacing: '0.1px', fontWeight: '400' }],
+        'label-lg': ['13px', { lineHeight: '18px', letterSpacing: '0.8px', fontWeight: '600' }],
+        'label-md': ['12px', { lineHeight: '16px', letterSpacing: '0.6px', fontWeight: '500' }],
+        'label-sm': ['11px', { lineHeight: '14px', letterSpacing: '0.5px', fontWeight: '500' }],
+      },
+      transitionDuration: {
+        'state-change': '150ms',
+        'surface-enter': '280ms',
+        'surface-exit': '180ms',
+        'image-hover': '450ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+        'surface-exit': '0ms',
+        'image-hover': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+        'surface-exit': 'cubic-bezier(0.3, 0, 1, 1)',
+        'image-hover': 'cubic-bezier(0.22, 1, 0.36, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Crimson+Pro:ital,wght@0,400;0,500;0,600;1,400&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Commissioner:wght@400;500;600&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>
+    .material-symbols-outlined { display: inline-block; width: 1em; height: 1em; line-height: 1 !important; box-sizing: content-box; overflow: hidden; white-space: nowrap; direction: ltr; vertical-align: middle; }
+    [hidden] { display: none !important; }
+  </style>
+</head>
+<body class="bg-surface text-on-surface font-body min-h-screen flex flex-col">
+
+  <!-- Compact Mobile Header -->
+  <header class="sticky top-0 z-30 bg-surface border-b border-outline">
+    <div class="px-gutter-md h-14 flex items-center justify-between gap-gutter-sm">
+      <button type="button" onclick="document.getElementById(&#39;mobile-nav&#39;).toggleAttribute(&#39;hidden&#39;)" aria-label="Open menu" class="inline-flex items-center justify-center w-10 h-10 text-on-surface cursor-pointer">
+        <span class="material-symbols-outlined text-title-lg">menu</span>
+      </button>
+      <a href="MobileHome.html" class="font-headline text-headline-sm text-on-surface tracking-tight" data-design-text-token="headline-sm">MIRACLE STORE</a>
+      <div class="flex items-center gap-gutter-xs">
+        <button type="button" onclick="document.getElementById(&#39;mobile-search-bar&#39;).toggleAttribute(&#39;hidden&#39;)" aria-label="Search" class="inline-flex items-center justify-center w-10 h-10 text-on-surface cursor-pointer">
+          <span class="material-symbols-outlined text-title-lg">search</span>
+        </button>
+      </div>
+    </div>
+
+    <!-- Mobile Search Input -->
+    <div id="mobile-search-bar" class="px-gutter-md pb-gutter-sm border-t border-outline pt-gutter-sm bg-surface-container-low">
+      <div class="relative flex items-center">
+        <span aria-hidden="true" class="material-symbols-outlined text-title-md text-on-surface-variant absolute left-gutter-sm pointer-events-none">search</span>
+        <input type="search" placeholder="Search watches, wallets, perfumes..." class="w-full bg-surface-container border border-outline-variant rounded-sm pl-9 pr-gutter-md py-gutter-xs font-body text-body-md text-on-surface placeholder:text-on-surface-variant focus:border-primary focus:ring-0 focus:outline-none">
+      </div>
+    </div>
+
+    <!-- Mobile Navigation Drawer -->
+    <nav id="mobile-nav" hidden aria-label="Mobile navigation" class="border-t border-outline bg-surface-container px-gutter-md py-gutter-md flex flex-col gap-gutter-sm">
+      <a href="MobileHome.html" class="font-label text-label-md uppercase text-on-surface py-gutter-xs border-b border-outline">Home</a>
+      <a href="../shop-catalogue/ShopCatalogue.html" class="font-label text-label-md uppercase text-on-surface-variant py-gutter-xs border-b border-outline">Shop All</a>
+      <a href="../category-watches/CategoryWatches.html" class="font-label text-label-md uppercase text-on-surface-variant py-gutter-xs border-b border-outline">Watches</a>
+      <a href="../shop-catalogue/ShopCatalogue.html?category=wallets" class="font-label text-label-md uppercase text-on-surface-variant py-gutter-xs border-b border-outline">Wallets</a>
+      <a href="../shop-catalogue/ShopCatalogue.html?category=eyewear" class="font-label text-label-md uppercase text-on-surface-variant py-gutter-xs border-b border-outline">Eyewear</a>
+      <a href="../shop-catalogue/ShopCatalogue.html?category=perfumes" class="font-label text-label-md uppercase text-on-surface-variant py-gutter-xs border-b border-outline">Perfumes</a>
+      <a href="../contact-us/ContactUs.html" class="font-label text-label-md uppercase text-on-surface-variant py-gutter-xs">Contact &amp; WhatsApp</a>
+    </nav>
+  </header>
+
+  <main class="flex-1 pb-20">
+    <!-- Mobile Hero -->
+    <section class="border-b border-outline bg-surface-container-low">
+      <div class="aspect-[4/3] w-full overflow-hidden border-b border-outline bg-surface-container">
+        <img src="https://lh3.googleusercontent.com/aida/ALJJyrDqDph439Hh-VQY_LdivEVofEk3elXpDL2eSbItHwy_dgjZcVECXhOINMH5vGqgGGvt6o-WCz9mG8-Ch25WwOmwHWq0KjeWnszkn_W0LMUXgFsu-N5q0w2ZRinFpRHayralpLDTznDIykeDgBlYmi0REX1Ce56KvfUJX4MDC1QuxkHoSVpuvg-ftuqI2eGI5nGkSmTKcYxILfJxp6pFJqlxXZbwIjDIEC3bUmDyzFXTvQNYWEhL8w9uYg" alt="Miracle Store lifestyle essentials" class="w-full h-full object-cover" data-stitch-original-src="311526f9c24b2d9c===../../images/hero_lifestyle.jpg">
+      </div>
+      <div class="px-gutter-md py-gutter-lg flex flex-col gap-gutter-sm">
+        <span class="font-label text-label-sm uppercase text-on-surface-variant" data-design-text-token="label-sm">Curated Essentials</span>
+        <h1 class="font-headline text-display-lg-mobile text-on-surface text-balance" data-design-text-token="display-lg-mobile">Everyday Essentials. Elevated.</h1>
+        <p class="font-body text-body-md text-on-surface-variant text-pretty" data-design-text-token="body-md">
+          Watches, leather wallets, eyewear, perfumes, and personal care curated for modern living.
+        </p>
+        <div class="pt-gutter-xs">
+          <a href="../shop-catalogue/ShopCatalogue.html" class="w-full inline-flex items-center justify-center bg-primary text-on-primary px-gutter-lg py-gutter-md rounded-sm font-label text-label-lg uppercase">
+            <span data-design-text-token="label-lg">Explore Collection</span>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- Thumb-Accessible Category Browsing -->
+    <section class="py-gutter-lg border-b border-outline">
+      <div class="px-gutter-md flex flex-col gap-gutter-md">
+        <h2 class="font-headline text-headline-lg-mobile text-on-surface" data-design-text-token="headline-lg-mobile">Browse Categories</h2>
+        <div class="flex flex-wrap gap-gutter-xs">
+          <a href="../category-watches/CategoryWatches.html" class="px-gutter-md py-gutter-sm rounded-sm bg-surface-container border border-outline-variant font-label text-label-sm uppercase text-on-surface">Watches</a>
+          <a href="../shop-catalogue/ShopCatalogue.html?category=wallets" class="px-gutter-md py-gutter-sm rounded-sm bg-surface-container border border-outline-variant font-label text-label-sm uppercase text-on-surface">Wallets</a>
+          <a href="../shop-catalogue/ShopCatalogue.html?category=eyewear" class="px-gutter-md py-gutter-sm rounded-sm bg-surface-container border border-outline-variant font-label text-label-sm uppercase text-on-surface">Eyewear</a>
+          <a href="../shop-catalogue/ShopCatalogue.html?category=perfumes" class="px-gutter-md py-gutter-sm rounded-sm bg-surface-container border border-outline-variant font-label text-label-sm uppercase text-on-surface">Perfumes</a>
+          <a href="../shop-catalogue/ShopCatalogue.html?category=beauty" class="px-gutter-md py-gutter-sm rounded-sm bg-surface-container border border-outline-variant font-label text-label-sm uppercase text-on-surface">Beauty &amp; Care</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- Two-Column Mobile Product Grid -->
+    <section class="py-gutter-lg">
+      <div class="px-gutter-md flex flex-col gap-gutter-md">
+        <div class="flex items-center justify-between gap-gutter-sm">
+          <h2 class="font-headline text-headline-lg-mobile text-on-surface" data-design-text-token="headline-lg-mobile">Featured (Demo)</h2>
+          <a href="../shop-catalogue/ShopCatalogue.html" class="font-label text-label-sm uppercase text-on-surface-variant">View All</a>
+        </div>
+
+        <div class="grid grid-cols-2 gap-gutter-sm items-stretch">
+          <article class="bg-surface-container border border-outline flex flex-col h-full">
+            <a href="../mobile-product-detail/MobileProductDetail.html" class="aspect-[4/5] w-full overflow-hidden bg-surface-container-low block">
+              <img src="https://lh3.googleusercontent.com/aida/ALJJyrBsQP_ENMdFL8IACaAAmo8R8n11ilaUecnj7O8jKnrsfLwIjfksE4tFP8bbDK3eFd9zKWma0b6MrVY4GHp40kQAA6NIk_Qb-np6dCri2miquc14xn3NAKRGrhru5CGTMzPqA5PXkh1WzUvq5sAUXTYIvms8WXrm87QhaT9cQYa-MnP6WzAjWSaC9y8tCCI-rgwOTkAiocUasY8uztBBqDeFhqW1vVZgFNf1aMJdMqUbo1Mp1YA" alt="Classic Ivory Dial Watch" class="w-full h-full object-cover" data-stitch-original-src="a2dee02193c1a533===../../images/cat_watches.jpg">
+            </a>
+            <div class="p-gutter-sm flex flex-col flex-1 justify-between gap-gutter-xs">
+              <div class="flex flex-col gap-gutter-xs">
+                <span class="font-label text-label-sm uppercase text-on-surface-variant" data-design-text-token="label-sm">Watches</span>
+                <h3 class="font-headline text-title-md text-on-surface" data-design-text-token="title-md">Classic Ivory Dial Watch</h3>
+              </div>
+              <p class="font-body text-body-sm text-on-surface-variant" data-design-text-token="body-sm">Price on enquiry</p>
+            </div>
+          </article>
+
+          <article class="bg-surface-container border border-outline flex flex-col h-full">
+            <a href="../mobile-product-detail/MobileProductDetail.html" class="aspect-[4/5] w-full overflow-hidden bg-surface-container-low block">
+              <img src="https://lh3.googleusercontent.com/aida/ALJJyrBolzaCQl91gDrz-ylnBo5Xi6BWjsu9bQCESSh36-9EeumiROObCvhtTF_zHsHrfjSCCryD_jyCzK62Vh9lUArJCCdVXEiJNMjzSbrDSwTeBbA6bIhowX56gPdubfmSq-8nggOJ16MpnoSFbomIab8CGOcBqkBf1Ah8FgT5ap5xei4EsNDOtu1naX9kQFIaPls2lxqIk7aBEDRhz1bE2K6fAFN-Ud5y94w307AfMc2o0vnHBsuj" alt="Espresso Leather Bifold" class="w-full h-full object-cover" data-stitch-original-src="27dd9616b9a4577f===../../images/cat_wallets.jpg">
+            </a>
+            <div class="p-gutter-sm flex flex-col flex-1 justify-between gap-gutter-xs">
+              <div class="flex flex-col gap-gutter-xs">
+                <span class="font-label text-label-sm uppercase text-on-surface-variant" data-design-text-token="label-sm">Wallets</span>
+                <h3 class="font-headline text-title-md text-on-surface" data-design-text-token="title-md">Espresso Slim Bifold</h3>
+              </div>
+              <p class="font-body text-body-sm text-on-surface-variant" data-design-text-token="body-sm">Price on enquiry</p>
+            </div>
+          </article>
+
+          <article class="bg-surface-container border border-outline flex flex-col h-full">
+            <a href="../mobile-product-detail/MobileProductDetail.html" class="aspect-[4/5] w-full overflow-hidden bg-surface-container-low block">
+              <img src="https://lh3.googleusercontent.com/aida/ALJJyrADaZYVrW2URgfBeKiClWcaDuzTS2lSw56jFNabY7abBSYVKCLWJ6K4jQUk1TcaWE0P3_4yFWnCF1_ujIqt5KlZpvHyqglRLe0TOTts2sfY0N7Vv3PZEGIfrn5d4OHK_ByBY8c7jc3ASAB-p6oNhvSpk6DZ-6DqFqa45loctknxvTRRWOb9BtGiiWBzT17514HshDU29lNamOkRBq242skjFmOykQswM2vwFEwXV5NC3KJWVWGQ" alt="Tortoiseshell Sun Frame" class="w-full h-full object-cover" data-stitch-original-src="172cb7b3f7ed5161===../../images/cat_eyewear.jpg">
+            </a>
+            <div class="p-gutter-sm flex flex-col flex-1 justify-between gap-gutter-xs">
+              <div class="flex flex-col gap-gutter-xs">
+                <span class="font-label text-label-sm uppercase text-on-surface-variant" data-design-text-token="label-sm">Eyewear</span>
+                <h3 class="font-headline text-title-md text-on-surface" data-design-text-token="title-md">Tortoiseshell Frame</h3>
+              </div>
+              <p class="font-body text-body-sm text-on-surface-variant" data-design-text-token="body-sm">Price on enquiry</p>
+            </div>
+          </article>
+
+          <article class="bg-surface-container border border-outline flex flex-col h-full">
+            <a href="../mobile-product-detail/MobileProductDetail.html" class="aspect-[4/5] w-full overflow-hidden bg-surface-container-low block">
+              <img src="https://lh3.googleusercontent.com/aida/ALJJyrDPDt8WvlJXbvL2mXIu_XkC4eTFpsNVVvM9VC3yoVbk8FWymX9u4alA1GDVrq9ODpr8kjNCsLsKX_N10B5Vu5Fnx5He5yuXSUiAVERLYS9j3V7VivJZijTc7QTqYump4KA7jaDDXSd4DI1lJNO5FLy2z3g9FU6aXBhJcsQlukdQDViK47CixDm-foIDXprwbXfHV2v3U3q-YT91EGqav6ELZD_3rJDpbCMH5UfXPgea1tKzMM68PQ" alt="Amber Botanical Eau de Parfum" class="w-full h-full object-cover" data-stitch-original-src="3260d7438a4ce59a===../../images/cat_perfumes.jpg">
+            </a>
+            <div class="p-gutter-sm flex flex-col flex-1 justify-between gap-gutter-xs">
+              <div class="flex flex-col gap-gutter-xs">
+                <span class="font-label text-label-sm uppercase text-on-surface-variant" data-design-text-token="label-sm">Perfumes</span>
+                <h3 class="font-headline text-title-md text-on-surface" data-design-text-token="title-md">Amber Eau de Parfum</h3>
+              </div>
+              <p class="font-body text-body-sm text-on-surface-variant" data-design-text-token="body-sm">Price on enquiry</p>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Sticky Bottom Mobile Bar -->
+  <nav aria-label="Bottom navigation" class="fixed bottom-0 inset-x-0 z-30 bg-surface-container border-t border-outline h-16 grid grid-cols-4 items-center">
+    <a href="MobileHome.html" class="flex flex-col items-center justify-center gap-gutter-xs text-on-surface">
+      <span class="material-symbols-outlined text-title-lg">home</span>
+      <span class="font-label text-label-sm uppercase">Home</span>
+    </a>
+    <a href="../shop-catalogue/ShopCatalogue.html" class="flex flex-col items-center justify-center gap-gutter-xs text-on-surface-variant">
+      <span class="material-symbols-outlined text-title-lg">grid_view</span>
+      <span class="font-label text-label-sm uppercase">Shop</span>
+    </a>
+    <a href="../mobile-product-detail/MobileProductDetail.html" class="flex flex-col items-center justify-center gap-gutter-xs text-on-surface-variant">
+      <span class="material-symbols-outlined text-title-lg">watch</span>
+      <span class="font-label text-label-sm uppercase">Item</span>
+    </a>
+    <a href="../contact-us/ContactUs.html" class="flex flex-col items-center justify-center gap-gutter-xs text-on-surface-variant">
+      <span class="material-symbols-outlined text-title-lg">chat</span>
+      <span class="font-label text-label-sm uppercase">Enquire</span>
+    </a>
+  </nav>
+
+
+</body></html>

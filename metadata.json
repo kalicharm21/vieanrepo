@@ -1,0 +1,6 @@
+{
+  "name": "Miracle Store",
+  "description": "Everyday Essentials. Elevated. A curated digital storefront for Miracle Store featuring watches, leather wallets, eyewear, perfumes, and personal-care essentials with direct WhatsApp enquiry.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
